@@ -25,7 +25,14 @@ I also had experience developing an AI agent for data analysis. I built a Python
 - REST API Integration
 
 ### Data Analysis & Modeling
+- Exploratory Data Analysis (EDA)
+- Statistical Inference (Confidence Intervals & Hypothesis Testing)
 - Predictive Modeling (Classification & Regression)
+- Text Mining
+
+### Data Visualization & Communication
+- Data Visualization
+- Technical Communication
 
 ### AI & Application Development
 - AI Agent Development
@@ -46,6 +53,8 @@ I also had experience developing an AI agent for data analysis. I built a Python
 - NumPy
 - Scikit-learn
 - Matplotlib
+- SciPy
+- NLTK
 - OpenAI Python SDK
 - Requests
 - Psycopg
